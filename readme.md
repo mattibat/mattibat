@@ -4,7 +4,7 @@ Hobby developer building web UIs, server-side tools, AI-powered software, and ch
 
 **Reach me:** Discord `matti.bat`
 
-**Current Projects:** Rustpane (Windows Interface makover in rust)
+**Current Projects:** EU PVP (most advanced FiveM Server oat)
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=mattibat&color=blue" alt="Profile views">
